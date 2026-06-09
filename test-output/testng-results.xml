@@ -2,24 +2,24 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-08T20:37:45 IST" name="Default suite" finished-at="2026-06-08T20:37:48 IST" duration-ms="2702">
+  <suite started-at="2026-06-09T18:26:41 IST" name="Default suite" finished-at="2026-06-09T18:26:43 IST" duration-ms="2458">
     <groups>
     </groups>
-    <test started-at="2026-06-08T20:37:45 IST" name="Default test" finished-at="2026-06-08T20:37:48 IST" duration-ms="2702">
-      <class name="com.portfolio.tests.CartTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.portfolio.tests.CartTest@55183b20]" started-at="2026-06-08T20:37:45 IST" name="setUp" finished-at="2026-06-08T20:37:48 IST" duration-ms="2473" status="PASS">
+    <test started-at="2026-06-09T18:26:41 IST" name="Default test" finished-at="2026-06-09T18:26:43 IST" duration-ms="2458">
+      <class name="com.portfolio.tests.EndToEndTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.portfolio.tests.EndToEndTest@55183b20]" started-at="2026-06-09T18:26:41 IST" name="setUp" finished-at="2026-06-09T18:26:43 IST" duration-ms="1993" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="verifyAddToCartFunctionality()[pri:0, instance:com.portfolio.tests.CartTest@55183b20]" started-at="2026-06-08T20:37:48 IST" name="verifyAddToCartFunctionality" finished-at="2026-06-08T20:37:48 IST" duration-ms="134" status="PASS">
+        <test-method signature="verifyOrderPlacement()[pri:0, instance:com.portfolio.tests.EndToEndTest@55183b20]" started-at="2026-06-09T18:26:43 IST" name="verifyOrderPlacement" finished-at="2026-06-09T18:26:43 IST" duration-ms="367" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyAddToCartFunctionality -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.portfolio.tests.CartTest@55183b20]" started-at="2026-06-08T20:37:48 IST" name="tearDown" finished-at="2026-06-08T20:37:48 IST" duration-ms="84" status="PASS">
+        </test-method> <!-- verifyOrderPlacement -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.portfolio.tests.EndToEndTest@55183b20]" started-at="2026-06-09T18:26:43 IST" name="tearDown" finished-at="2026-06-09T18:26:43 IST" duration-ms="82" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- com.portfolio.tests.CartTest -->
+      </class> <!-- com.portfolio.tests.EndToEndTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
